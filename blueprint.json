@@ -1,0 +1,25 @@
+{
+  "name": "desktop-app",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Cross-platform desktop app starter with Tauri 2 (or Electron): web UI in React or Angular, a typed and validated IPC contract, least-privilege capabilities, file access only to folders the user grants, local SQLite, signed auto-updates with staged rollout, window state, tray, deep links and installers for macOS, Windows and Linux. Spec-driven",
+  "image": "assets/icon.png",
+  "layers": [
+    "frontend",
+    "backend",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Tauri 2 (Rust)",
+    "Electron (alternative)",
+    "React or Angular",
+    "SQLite",
+    "Vite",
+    "Playwright / WebdriverIO"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in tauri-apps/tauri (docs, plugins, examples), electron-react-boilerplate, the Electron security checklist, and the Apple/Microsoft signing and notarization guides (no code copied)"
+}
